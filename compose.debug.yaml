@@ -1,0 +1,6 @@
+services:
+  kqsw:
+    image: kqsw
+    build:
+      context: .
+      dockerfile: ./Dockerfile

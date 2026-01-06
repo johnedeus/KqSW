@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "SSH FS - kqshw",
+			"uri": "ssh://kqshw/var/www/html"
+		}
+	],
+	"settings": {}
+}
